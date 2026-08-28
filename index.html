@@ -1,0 +1,592 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Teacher's Day- Sir Bhami🙂🧡</title>
+
+<style>
+
+/* =========================
+   GENERAL
+========================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background: #eee9df;
+    color: #292d2a;
+    font-family: "Courier New", monospace;
+    overflow-x: hidden;
+}
+
+.page {
+    min-height: 100vh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.page.active {
+    display: flex;
+}
+
+
+/* =========================
+   PAGE 1
+========================= */
+
+.page1 {
+    text-align: center;
+    background:
+        radial-gradient(circle at 10% 20%, #dce7dc 0 3px, transparent 4px),
+        radial-gradient(circle at 90% 70%, #dce7dc 0 3px, transparent 4px),
+        #eee9df;
+}
+
+.intro {
+    max-width: 900px;
+    animation: fadeIn 1.5s ease;
+}
+
+.small-code {
+    color: #66806e;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.big-title {
+    font-family: Georgia, serif;
+    font-size: clamp(48px, 9vw, 100px);
+    line-height: 0.95;
+    font-weight: bold;
+    letter-spacing: -3px;
+    color: #28342d;
+}
+
+.favourite {
+    margin-top: 25px;
+    font-family: Georgia, serif;
+    font-size: clamp(25px, 5vw, 45px);
+    color: #66806e;
+    font-weight: bold;
+}
+
+.teacher-name {
+    margin-top: 15px;
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 5vw, 55px);
+    color: #343a36;
+}
+
+.decor {
+    margin: 30px 0;
+    font-size: 25px;
+    letter-spacing: 12px;
+}
+
+button {
+    border: none;
+    background: #536f5d;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-family: "Courier New", monospace;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 8px 20px rgba(50,70,55,0.18);
+}
+
+button:hover {
+    transform: translateY(-3px);
+    background: #3f5948;
+}
+
+
+
+.computer {
+    width: min(850px, 100%);
+    background: #252825;
+    border-radius: 18px;
+    padding: 12px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+}
+
+.topbar {
+    height: 38px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 12px;
+    color: #d8d8d8;
+    font-size: 13px;
+}
+
+.dot {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: #aaa;
+}
+
+.screen {
+    background: #f5f2eb;
+    border-radius: 10px;
+    padding: 45px;
+    text-align: center;
+}
+
+.program-title {
+    font-family: Georgia, serif;
+    font-size: clamp(40px, 7vw, 70px);
+    font-weight: bold;
+    color: #29332d;
+}
+
+.subtitle {
+    color: #66806e;
+    margin: 10px 0 40px;
+}
+
+.code-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 25px;
+    text-align: left;
+    background: #202522;
+    color: #dce8df;
+    border-radius: 12px;
+    line-height: 1.8;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.green {
+    color: #a8c8ae;
+}
+
+.purple {
+    color: #c7a9d9;
+}
+
+.pink {
+    color: #e5b6b6;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    max-width: 650px;
+    margin: 25px auto;
+}
+
+.stat {
+    background: #e0e7df;
+    border-radius: 10px;
+    padding: 15px 5px;
+    font-size: 12px;
+}
+
+.stat strong {
+    display: block;
+    font-size: 25px;
+    color: #536f5d;
+    margin-top: 5px;
+}
+
+.status {
+    margin: 20px;
+    font-size: 15px;
+}
+.system-message {
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 18px 22px;
+    background: #e4ebe4;
+    border-left: 4px solid #536f5d;
+    border-radius: 8px;
+    text-align: left;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #35463b;
+}
+
+.system-message span {
+    color: #536f5d;
+    font-weight: bold;
+}
+
+.status strong {
+    color: #536f5d;
+}
+
+
+/* =========================
+   PAGE 3
+========================= */
+
+.letter-page {
+    background: #eee9df;
+}
+
+.letter {
+    width: min(750px, 100%);
+    background: #fffdf8;
+    padding: clamp(30px, 7vw, 65px);
+    border-radius: 5px;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.12);
+    border-top: 6px solid #66806e;
+    animation: fadeIn 1s ease;
+}
+
+.letter-title {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: clamp(35px, 6vw, 55px);
+    color: #29332d;
+    margin-bottom: 35px;
+}
+
+.letter p {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.signature {
+    text-align: right;
+    color: #66806e;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 18px;
+    margin-top: 30px;
+}
+
+.heart {
+    text-align: center;
+    font-size: 30px;
+    margin: 25px;
+}
+
+
+/* =========================
+   ANIMATION
+========================= */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .screen {
+        padding: 25px 15px;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .code-card {
+        font-size: 12px;
+    }
+
+    .letter p {
+        font-size: 16px;
+    }
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =================================================
+     PAGE 1
+================================================= -->
+
+<section id="page1" class="page page1 active">
+
+    <div class="intro">
+
+        <div class="small-code">
+            // A little something I made especially for you...
+        </div>
+
+        <div class="big-title">
+            HAPPY<br>
+            TEACHER'S DAY
+        </div>
+
+        <div class="favourite">
+            To My Favourite Maths Teacher 🌿
+        </div>
+
+        <div class="teacher-name">
+            ✦ Mr. Bhami Weiroi Lyngdoh ✦
+        </div>
+
+        <div class="decor">
+            ✨ 💻 🌿 ✨
+        </div>
+
+        <button onclick="goToPage(2)">
+            CLICK HERE →
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+     PAGE 2
+================================================= -->
+
+<section id="page2" class="page">
+
+    <div class="Maths and Homeroom">
+
+        <div class="topbar">
+
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+
+            <span style="margin-left:10px;">
+                teacher_day.exe
+            </span>
+
+        </div>
+
+
+        <div class="screen">
+
+            <div class="program-title">
+                HOMEROOM.exe
+            </div>
+
+            <div class="subtitle">
+                A program written with gratitude 💻🌿
+            </div>
+
+
+            <div class="code-card">
+
+                <div>
+                    <span class="purple">class</span>
+                    <span class="green">Teacher</span> {
+                </div>
+
+                <div>
+                    &nbsp;&nbsp;name =
+                    <span class="pink">
+                        "Mr. Bhami W. Lyngdoh"
+                    </span>;
+                </div>
+
+                <div>
+                    &nbsp;&nbsp;subject =
+                    <span class="pink">
+                        "Mathematics"
+                    </span>;
+                </div>
+
+                <br>
+
+                <div>
+                    &nbsp;&nbsp;understanding =
+                    <span class="green">Infinity</span>;
+                </div>
+
+                <div>
+                    &nbsp;&nbsp;friendliness =
+                    <span class="green">Infinity</span>;
+                </div>
+
+                <div>
+                    &nbsp;&nbsp;patience =
+                    <span class="green">Infinity</span>;
+                </div>
+
+                <div>
+                    &nbsp;&nbsp;math skills =
+                    <span class="green">"Infinity"</span>;
+                </div>
+
+                <div>}</div>
+
+            </div>
+
+
+            <div class="stats">
+
+                <div class="stat">
+                    Understanding
+                    <strong>∞</strong>
+                </div>
+
+                <div class="stat">
+                    Friendliness
+                    <strong>∞</strong>
+                </div>
+
+                <div class="stat">
+                    Patience
+                    <strong>∞</strong>
+                </div>
+
+                <div class="stat">
+                    Math Skills
+                    <strong>∞</strong>
+                </div>
+
+            </div>
+
+
+            <div class="status">
+                STATUS:
+                <strong>
+                    CLASS FAVOURITE ❤️
+                </strong>
+            </div>
+
+            <div class="system-message">
+    <span>// SYSTEM MESSAGE</span><br><br>
+
+    Some teachers teach a subject.<br>
+    Some make their students feel understood. ❤️
+</div>
+
+            <button onclick="goToPage(3)">
+                &lt; READ MY MESSAGE /&gt;
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =================================================
+     PAGE 3 — APPRECIATION LETTER
+================================================= -->
+
+<section id="page3" class="page letter-page">
+
+    <div class="letter">
+
+        <div class="letter-title">
+            A Little Thank You 💌
+        
+         </div>
+        <p>
+            Dear Bhami Sir, 🌷
+        </p>
+
+        <p>
+            I just wanted to take a moment to say thank you for
+            being such a friendly and understanding teacher. 😊
+        </p>
+
+        <p>
+            I really appreciate how you understand that we are
+            students with our own feelings, moods and struggles,
+            and how you are always approachable and friendly with us.
+            It makes a difference to feel that our teacher actually
+            understands us as people, not just as students. ❤️
+        </p>
+
+        <p>
+            Of course, you have also managed to make Mathematics
+            considerably less terrifying than it sometimes wants
+            to be. 😂📐
+        </p>
+
+        <p>
+            Thank you for all the patience, effort and friendliness
+            you bring to our class. I hope you know that it is
+            genuinely appreciated.
+        </p>
+
+        <p>
+            Happy Teacher's Day, Sir! 🎉
+        </p>
+
+        <div class="heart">
+            📐 + 😊 + ❤️ = ⭐
+        </div>
+
+       
+        <div class="signature">
+
+            With lots of gratitude,<br><br>
+
+            YOURS ARUSHI ✨
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<script>
+
+/* =========================
+   PAGE NAVIGATION
+========================= */
+
+function goToPage(pageNumber) {
+
+    document.querySelectorAll(".page").forEach(function(page) {
+
+        page.classList.remove("active");
+
+    });
+
+
+    document
+        .getElementById("page" + pageNumber)
+        .classList.add("active");
+
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+}
+
+</script>
+
+
+</body>
+</html>
